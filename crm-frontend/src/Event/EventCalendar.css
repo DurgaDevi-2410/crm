@@ -1,0 +1,14 @@
+.event-date {
+  background-color: #6c5ce7 !important;
+  color: white !important;
+  border-radius: 50%;
+  font-weight: bold;
+}
+
+.event-panel {
+  background: #1e1e1e;
+  color: white;
+  padding: 15px;
+  border-radius: 10px;
+  margin-top: 20px;
+}

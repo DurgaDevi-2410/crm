@@ -1,0 +1,186 @@
+/* ===================== GENERAL ===================== */
+.dashboard-wrapper {
+  padding: 20px 30px;
+  background: #f5f7fb;
+  min-height: 100vh;
+  font-family: "Inter", sans-serif;
+}
+
+.welcome-text {
+  font-size: 28px;
+  font-weight: 700;
+  color: #2e2e2e;
+  margin-bottom: 20px;
+}
+
+/* Loader */
+.loader-container {
+  text-align: center;
+  margin-top: 100px;
+  font-size: 20px;
+}
+
+/* ===================== KPI BOXES ===================== */
+.kpi-box {
+  background: #fff;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0px 4px 14px rgba(0, 0, 0, 0.06);
+  transition: 0.2s;
+}
+
+.kpi-box:hover {
+  transform: translateY(-3px);
+}
+
+.kpi-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.kpi-icon {
+  width: 45px;
+  height: 45px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.kpi-label {
+  font-size: 15px;
+  color: #555;
+  font-weight: 500;
+}
+
+.kpi-value {
+  font-size: 26px;
+  font-weight: 700;
+  margin-top: 12px;
+}
+
+.blue {
+  background: #4e73df;
+}
+.yellow {
+  background: #f6c23e;
+}
+.red {
+  background: #e74a3b;
+}
+.green {
+  background: #1cc88a;
+}
+
+.mini-chart {
+  margin-top: 14px;
+  height: 6px;
+  border-radius: 10px;
+}
+
+.blue-bg {
+  background: rgba(78, 115, 223, 0.2);
+}
+.red-bg {
+  background: rgba(231, 74, 59, 0.2);
+}
+.green-bg {
+  background: rgba(28, 200, 138, 0.2);
+}
+.yellow-bg {
+  background: rgba(246, 194, 62, 0.2);
+}
+
+/* ===================== CHART CARDS ===================== */
+.chart-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.05);
+}
+
+.chart-card h6 {
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.empty-text {
+  padding: 20px;
+  text-align: center;
+  color: #888;
+}
+
+/* ===================== INFO CARDS ===================== */
+.info-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0px 4px 14px rgba(0,0,0,0.06);
+  transition: 0.2s;
+}
+
+.info-card:hover {
+  transform: translateY(-4px);
+}
+
+.info-card h4 {
+  font-size: 17px;
+  font-weight: 600;
+  margin-top: 12px;
+  color: #444;
+}
+
+.info-card p {
+  margin-top: 6px;
+  font-size: 22px;
+  color: #111;
+  font-weight: 700;
+}
+
+/* ===================== ALERT CARDS ===================== */
+.alert-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 14px;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.05);
+}
+
+.alert-card h5 {
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.alert-card p {
+  font-size: 14px;
+  margin: 0;
+}
+
+.red-alert {
+  border-left: 6px solid #e74a3b;
+}
+
+.yellow-alert {
+  border-left: 6px solid #f6c23e;
+}
+
+.blue-alert {
+  border-left: 6px solid #4e73df;
+}
+
+/* ===================== RESPONSIVE FIXES ===================== */
+@media (max-width: 768px) {
+  .kpi-box {
+    text-align: center;
+  }
+  .kpi-top {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

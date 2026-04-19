@@ -1,0 +1,116 @@
+/* AddCourse.css - Revised for Horizontal Layout */
+
+/* --- General Structure (Keep these) --- */
+.wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 40px 20px;
+  background-color: #f4f7f6;
+  position: relative;
+  top: 40px;
+}
+
+.form-box {
+  width: 100%;
+  max-width: 800px; /* Increased max-width to accommodate two columns */
+  padding: 30px 40px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.form-box h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #0f2733;
+  font-size: 24px;
+  font-weight: 600;
+  border-bottom: 2px solid #14b8ff;
+  padding-bottom: 10px;
+}
+
+/* --- New Horizontal Layout Logic --- */
+
+/* This class groups elements that should appear side-by-side */
+.form-row {
+  display: flex;
+  gap: 20px; /* Space between columns */
+  margin-bottom: 10px; /* Space below the row */
+}
+
+/* This targets the input wrapper inside the row, making each fill half the width */
+.form-row > div {
+  flex: 1; /* Makes each column take up equal space */
+  display: flex; /* Use flex for inner content */
+  flex-direction: column; /* Stack label above input within the column */
+}
+
+/* --- Input and Label Styling (Modified slightly) --- */
+
+.form-box label {
+  font-weight: 500;
+  margin-top: 15px; /* Use top margin to separate from the previous field */
+  margin-bottom: 5px;
+  color: #555;
+  font-size: 14px;
+}
+
+/* Labels inside a .form-row should not have the large top margin, as the row handles spacing */
+.form-row label {
+  margin-top: 0;
+}
+
+
+.form-box input[type="text"],
+.form-box input[type="number"],
+.form-box select,
+.form-box textarea {
+  width: 100%;
+  padding: 10px 15px;
+  /* Removed margin-bottom here, as .form-row handles spacing */
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+  font-size: 16px;
+  color: #333;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.form-box input:focus,
+.form-box select:focus,
+.form-box textarea:focus {
+  border-color: #14b8ff;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(20, 184, 255, 0.25);
+}
+
+.form-box textarea {
+  resize: vertical;
+  min-height: 100px;
+  /* Textarea will likely remain a full-width element outside of a .form-row */
+}
+
+/* --- Button Styling (Keep this) --- */
+.btn {
+  background-color: #14b8ff;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 25px;
+  transition: all 0.3s;
+  align-self: center;
+  width: 100%;
+  max-width: 250px;
+}
+
+.btn:hover {
+  background-color: #0fa2e6;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(20, 184, 255, 0.3);
+}

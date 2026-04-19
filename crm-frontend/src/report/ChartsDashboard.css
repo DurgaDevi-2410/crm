@@ -1,0 +1,77 @@
+/* src/report/ChartsDashboard.css */
+
+/* Variables */
+:root {
+    --card-bg: #fff;
+    --primary-color: #5d5dff; 
+    --text-color: #333;
+    --light-text: #666;
+    --border-color: #eee;
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.main-dashboard-container {
+    padding: 20px;
+}
+
+.card {
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: var(--shadow);
+    margin-bottom: 20px;
+}
+
+.quick-overview > p {
+    color: var(--light-text);
+    margin-bottom: 20px;
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.embed-card {
+    padding: 0;
+}
+
+.embed-card > div {
+    padding: 20px;
+}
+
+.controls {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    padding: 15px 0;
+    margin-top: 10px;
+    border-top: 1px solid var(--border-color);
+}
+
+.btn {
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.2s;
+    border: none;
+    font-size: 0.9em;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #4b4bdf;
+}
+
+@media (max-width: 900px) {
+    .grid-2 {
+        grid-template-columns: 1fr;
+    }
+}

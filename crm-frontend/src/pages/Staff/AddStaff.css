@@ -1,0 +1,201 @@
+/* --- Global Reset & Body Styles --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #eef1f6;
+    margin: 0;
+    padding: 0;
+}
+
+/* --- Main Container & Typography --- */
+.AddStaff-container {
+    padding: 30px;
+    max-width: 1200px;
+    margin: 30px auto;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+}
+
+.AddStaff-container h2 {
+    color: #004d99;
+    border-bottom: 3px solid #007bff;
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+}
+
+.AddStaff-container h3 {
+    color: #4a4a4a;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    border-left: 4px solid #007bff;
+    padding-left: 10px;
+}
+
+/* --- Form Styling --- */
+.AddStaff-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Two columns for a cleaner layout */
+    gap: 15px 25px;
+    padding: 20px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    margin-bottom: 40px;
+}
+
+/* Make headers and submit buttons span both columns */
+.AddStaff-form h3,
+.AddStaff-form .AddStaff-button {
+    grid-column: span 2;
+}
+
+/* --- Input, Select, and Label Styling (Targeting by element type) --- */
+.AddStaff-form input:not([type="file"]),
+.AddStaff-form select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    width: 100%; /* Important for grid layout */
+    box-sizing: border-box;
+}
+
+.AddStaff-form input:focus,
+.AddStaff-form select:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.2);
+}
+
+/* --- Photo Preview Styling --- */
+.photo-label {
+    font-weight: bold;
+    color: #555;
+    margin-top: 5px;
+    grid-column: span 2; /* Ensure label spans both columns */
+}
+
+.photo-preview {
+    border-radius: 50%;
+    border: 3px solid #007bff;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+/* --- Buttons --- */
+.AddStaff-button {
+    padding: 12px;
+    background: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.1s;
+    margin-top: 10px;
+}
+
+.AddStaff-button:hover {
+    background-color: #218838;
+}
+
+.cancel-button {
+    background-color: #dc3545;
+    margin-left: 10px;
+}
+
+.cancel-button:hover {
+    background-color: #c82333;
+}
+
+/* -------------------------------------- */
+/* --- Staff Table Styling --- */
+/* -------------------------------------- */
+.staff-list-section {
+    overflow-x: auto; /* Ensures horizontal scroll on small screens */
+}
+
+.staff-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.staff-table th, .staff-table td {
+    border: 1px solid #ddd;
+    padding: 12px 15px;
+    text-align: left;
+    vertical-align: middle;
+}
+
+.staff-table th {
+    background-color: #007bff;
+    color: white;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+.staff-table tr:nth-child(even) {
+    background-color: #f8f8f8;
+}
+
+.staff-table tr:hover {
+    background-color: #f1f1f1;
+}
+
+.staff-photo-thumb {
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #ccc;
+}
+
+/* --- Status Badges --- */
+.status-badge {
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+    color: white;
+}
+
+.status-active {
+    background-color: #28a745; /* Green */
+}
+
+.status-inactive {
+    background-color: #6c757d; /* Gray */
+}
+
+.status-on-leave {
+    background-color: #ffc107; /* Yellow */
+    color: #333;
+}
+
+/* --- Action Buttons (Edit/Delete) --- */
+.action-button {
+    padding: 6px 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+    margin-right: 5px;
+    transition: opacity 0.2s;
+}
+
+.action-button:hover {
+    opacity: 0.8;
+}
+
+.edit-button {
+    background-color: #007bff;
+    color: white;
+}
+
+.delete-button {
+    background-color: #dc3545;
+    color: white;
+}

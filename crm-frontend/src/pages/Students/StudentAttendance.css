@@ -1,0 +1,198 @@
+/* --- Global Layout --- */
+.page-layout {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+    flex-direction: row-reverse; /* Sidebar (calendar) moves to right */
+   
+}
+
+.main-content {
+    flex-grow: 1;
+}
+.marking{
+ position: relative;
+    top: 75px;
+}
+
+.sidebar {
+    width: 280px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* --- Filter Controls Layout --- */
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 20px;
+    align-items: flex-end; 
+}
+
+.control {
+    display: flex;
+    flex-direction: column;
+}
+
+.controls label {
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: #555;
+}
+
+.controls select, 
+.controls input {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    min-width: 150px;
+}
+
+.search-btn {
+    padding: 9px 15px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* --- Summary Box Styles --- */
+.summary-box {
+    padding: 15px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; 
+    color: #333;
+    border: 1px solid #c82020; /* added border instead of shadow */
+    background-color: #ea1717; /* clean white background */
+}
+
+.summary-box .icon {
+    font-size: 24px;
+    margin-right: 15px;
+}
+
+.summary-box .count {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.summary-box .label {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.total-students { background-color: #fce883; } 
+.present-today { background-color: #c8e6c9; }
+.absent-today { background-color: #ffcdd2; }
+
+/* --- Calendar/Date Box Styles --- */
+.summary-date-calendar {
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #ddd; /* clean border */
+    user-select: none;
+}
+
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+/* Ensure the text is visible and prominent */
+.calendar-header .month-year-text {
+    font-weight: 600; 
+    color: #333;
+}
+
+.calendar-header button {
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    color: #333;
+    padding: 0 5px;
+}
+
+.day-grid-header {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    text-align: center;
+    font-size: 12px;
+    color: #999;
+    padding-bottom: 5px;
+}
+
+.day-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    text-align: center;
+}
+
+.day-cell {
+    padding: 8px 0;
+    cursor: pointer;
+    border-radius: 50%;
+    margin: 2px;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.1s;
+}
+
+.day-cell.other-month-day {
+    color: #ccc; 
+    cursor: default;
+}
+
+.day-cell.current-month-day {
+    color: #333;
+}
+
+.day-cell.selected-day {
+    background-color: #4CAF50;
+    color: white !important; 
+    font-weight: bold;
+}
+
+/* --- Table Styles --- */
+.status-circle {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    border: 2px solid #ccc;
+    display: inline-block;
+    cursor: pointer;
+    background-color: white;
+}
+
+.status-circle.selected {
+    border-color: #14b8ff;
+    background-color: #14b8ff;
+}
+
+.save-row {
+    margin-top: 20px;
+    text-align: right;
+}
+
+.save-btn {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}

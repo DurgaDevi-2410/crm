@@ -1,0 +1,157 @@
+/* 🌟 MAIN FORM CONTAINER */
+.add-student-container {
+  width: 100%;
+  background: #ffffff;
+  padding: 25px 30px;
+  margin: 50px auto;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.add-student-container h2 {
+  font-size: 25px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #1e293b;
+}
+
+/* 🌟 GRID LAYOUT (3 Columns like your image) */
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+/* 🌟 INPUT / SELECT / TEXTAREA STYLING */
+.student-form input,
+.student-form select,
+.student-form textarea {
+  width: 90%;
+  padding: 12px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  background: #f8fafc;
+  transition: 0.2s;
+}
+
+.student-form input:focus,
+.student-form select:focus,
+.student-form textarea:focus {
+  border-color: #2563eb;
+  background: #ffffff;
+  box-shadow: 0 0 4px rgba(37, 99, 235, 0.3);
+}
+
+/* File inputs clean */
+.student-form input[type="file"] {
+  background: #ffffff;
+  padding: 8px;
+}
+
+/* 🌟 SUBMIT BUTTON LIKE YOUR IMAGE */
+.submit-btn {
+  margin-top: 25px;
+  padding: 12px 22px;
+  background: #0d47a1;
+  color: white;
+  border: none;
+  float: right;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+ position: relative;
+ bottom: 60px;
+}
+
+.submit-btn:hover {
+  background: #08306b;
+}
+/* Make selected inputs full width */
+.full-width {
+ width: 345px !important;
+}
+
+
+/* ============================= */
+/* 📱 RESPONSIVE MEDIA QUERIES   */
+/* ============================= */
+
+/* 🖥 Extra large screens */
+@media (max-width: 1400px) {
+  .form-grid {
+    gap: 18px;
+  }
+}
+
+/* 💻 Large desktops */
+@media (max-width: 1200px) {
+  .form-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* 🖥 Medium laptops / tablets landscape */
+@media (max-width: 1024px) {
+  .form-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* 📱 Tablets portrait */
+@media (max-width: 992px) {
+  .add-student-container {
+    padding: 20px;
+  }
+  .form-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* 📱 Tablet small */
+@media (max-width: 768px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+  .submit-btn {
+    width: 100%;
+    float: none;
+  }
+}
+
+/* 📱 Mobile large phones */
+@media (max-width: 600px) {
+  .add-student-container {
+    padding: 15px;
+  }
+  .student-form input,
+  .student-form select,
+  .student-form textarea {
+    font-size: 13px;
+    padding: 10px;
+  }
+}
+
+/* 📱 Normal phones */
+@media (max-width: 480px) {
+  .add-student-container h2 {
+    font-size: 20px;
+  }
+  .submit-btn {
+    padding: 10px 16px;
+  }
+}
+
+/* 📱 Very small phones */
+@media (max-width: 360px) {
+  .add-student-container {
+    padding: 10px;
+  }
+  .student-form input,
+  .student-form select,
+  .student-form textarea {
+    font-size: 12px;
+  }
+}

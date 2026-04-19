@@ -1,0 +1,202 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Sirin+Stencil&family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap');
+
+
+
+.top-navbar {
+  width: 100%;
+  height: 83px !important;
+  background: #0f2733 !important;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 25px;
+  font-family: "Inter", sans-serif;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* LEFT BRAND AREA */
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  
+}
+
+/* Blue rounded square background */
+.brand-logo {
+  width: 35px;
+  height: 35px;
+  background: #14b8ff;  /* bright aqua blue */
+  border-radius: 12px;  /* curved corner */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+
+/* Brand text */
+.brand-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: #ffffff;
+  letter-spacing: 0.5px;
+  margin-top: 20px;
+}
+
+
+/* CENTER ICONS */
+.nav-center {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-item-wrapper {
+  position: relative;
+}
+
+/* Normal round icon */
+.nav-icon {
+  width: 42px;
+  height: 42px;
+  background: #0c2431;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #12394b;
+  color: white;
+  transition: 0.2s;
+
+}
+.nav-icon,
+.nav-pill,
+.dropdown-item,
+.nav-center a {
+  text-decoration: none !important;
+}
+
+
+.nav-icon:hover {
+  background: #1b3f52;
+}
+
+/* Active pill button */
+.nav-pill {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 18px;
+  border-radius: 30px;
+  background: #0c2431;
+  border: 1px solid #12394b;
+  color: white;
+  min-height: 42px;
+}
+
+.active-pill {
+  background: #102d3e;
+  border: 1px solid #2ea5ff;
+}
+
+.pill-label {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Dropdown */
+.dropdown-menu {
+  position: absolute;
+  top: 55px;
+  min-width: 180px;
+  background: #123645;
+  border-radius: 10px;
+  border: 1px solid #195066;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  z-index: 20;
+}
+
+.dropdown-item {
+  color: white;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+
+.dropdown-item:hover {
+  background: #1d556b;
+}
+
+/* RIGHT */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 40px;
+  width: 240px;
+  background: linear-gradient(135deg, #0f2733, #183c4c);
+  padding: 10px 18px !important;
+  border-radius: 40px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: inset 0 0 4px rgba(255, 255, 255, 0.05),
+              0 4px 10px rgba(0, 0, 0, 0.25);
+  transition: 0.25s ease-in-out;
+ 
+}
+
+.search-box:hover {
+  box-shadow: inset 0 0 6px rgba(255, 255, 255, 0.10),
+              0 4px 12px rgba(0, 0, 0, 0.35);
+}
+
+.search-box input {
+  background: transparent !important;
+  border: none !important;
+  outline: none;
+  color: #dce6eb;
+  font-size: 14px;
+  width: 160px;
+}
+
+.search-box input::placeholder {
+  color: rgba(230, 240, 255, 0.6);
+  text-align: start;
+ position: relative;
+ top: 7px;
+}
+
+.search-box svg {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+
+.notif-icon {
+  width: 40px;
+  height: 40px;
+  background: #0c2431;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #153a4b;
+}
+
+.profile-pic {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+

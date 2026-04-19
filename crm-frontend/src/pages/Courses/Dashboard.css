@@ -1,0 +1,102 @@
+.dashboard {
+  padding: 20px;
+  animation: fadeInPage 0.6s ease;
+}
+
+@keyframes fadeInPage {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.title {
+  font-size: 26px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.card {
+  background: white;
+  padding: 18px;
+  border-radius: 14px;
+  box-shadow: 0 2px 10px #ddd;
+  text-align: center;
+  transition: transform 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.icon {
+  font-size: 35px;
+  margin-bottom: 8px;
+  color: #4A90E2;
+}
+
+.card h4 {
+  margin-bottom: 8px;
+  font-size: 17px;
+  color: #444;
+}
+
+.card p {
+  font-size: 26px;
+  font-weight: bold;
+}
+
+/* Fade-in animations for cards */
+.fade-in {
+  opacity: 0;
+  animation: fadeInUp 0.6s forwards;
+}
+
+.delay-1 { animation-delay: 0.2s; }
+.delay-2 { animation-delay: 0.4s; }
+.delay-3 { animation-delay: 0.6s; }
+
+@keyframes fadeInUp {
+  from { transform: translateY(15px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+/* Charts */
+.chart-grid {
+  margin-top: 25px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.chart-box {
+  background: white;
+  padding: 18px;
+  border-radius: 14px;
+  box-shadow: 0 2px 10px #ddd;
+}
+
+.zoom-in {
+  opacity: 0;
+  transform: scale(0.9);
+  animation: zoomIn 0.5s forwards;
+}
+
+@keyframes zoomIn {
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.delay-1 { animation-delay: 0.3s; }
+
+.loading {
+  font-size: 20px;
+  padding: 20px;
+  text-align: center;
+}

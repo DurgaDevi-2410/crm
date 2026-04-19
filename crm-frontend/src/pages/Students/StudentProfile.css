@@ -1,0 +1,321 @@
+/* === Global Layout === */
+.profile-page {
+  display: flex;
+  height: 100vh;
+  background: #f4f7fc;
+  font-family: "Poppins", sans-serif;
+}
+
+/* === Sidebar === */
+
+
+.student-item {
+  padding: 10px;
+  background: #334155;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.student-item:hover {
+  background: #475569;
+}
+
+.student-item.active {
+  background: #64748b;
+}
+
+.student-item .name {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.student-item .meta {
+  font-size: 12px;
+  color: #cbd5e1;
+}
+
+/* === Right Content === */
+.content {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.placeholder {
+  font-size: 18px;
+  text-align: center;
+  color: #64748b;
+  margin-top: 50px;
+}
+
+/* === Action Buttons === */
+.actions-row {
+  margin-bottom: 15px;
+}
+
+.actions-row button {
+  background-color: #3b82f6;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 6px;
+  border: none;
+  margin-right: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.actions-row button:hover {
+  background-color: #2563eb;
+}
+
+/* === Profile Card === */
+.profile-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.top {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.photo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #cbd5e1;
+  border: 3px solid #e2e8f0;
+  position: relative;
+}
+
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.no-photo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  font-size: 14px;
+  color: white;
+}
+
+.upload-btn {
+  font-size: 12px;
+  color: #3b82f6;
+  cursor: pointer;
+  margin-top: 8px;
+  display: inline-block;
+}
+
+.upload-btn input {
+  display: none;
+}
+
+.basic h2 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.row {
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+/* === Sections === */
+.section {
+  margin-top: 20px;
+}
+
+.section h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  border-bottom: 2px solid #e5e7eb;
+  padding-bottom: 5px;
+}
+
+.section div {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+/* === Uploaded Documents List === */
+.docs-list {
+  list-style: none;
+  padding: 0;
+}
+
+.doc-item {
+  display: flex;
+  justify-content: space-between;
+  background: #f1f5f9;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
+
+.doc-actions button {
+  background: #3b82f6;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  margin-left: 5px;
+  transition: 0.3s;
+}
+
+.doc-actions button:hover {
+  background: #2563eb;
+}
+
+/* === Edit Form Section === */
+.edit-form {
+  margin-top: 20px;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.edit-form .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.edit-form input,
+.edit-form select {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  width: 100%;
+}
+
+.edit-actions {
+  margin-top: 15px;
+}
+
+.edit-actions button {
+  background: #22c55e;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 6px;
+  border: none;
+  margin-right: 8px;
+  cursor: pointer;
+}
+
+.edit-actions button:last-child {
+  background: #ef4444;
+}
+
+.edit-actions button:hover {
+  opacity: 0.9;
+}
+
+/* === Preview Modal === */
+.preview-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.preview-inner {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 90%;
+  max-height: 90%;
+  text-align: center;
+}
+
+.preview-inner img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.preview-footer {
+  margin-top: 10px;
+}
+
+.preview-footer button {
+  margin-top: 10px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  background: #ef4444;
+  color: white;
+}
+
+/* === Responsive Design === */
+@media (max-width: 768px) {
+  .profile-page {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    height: auto;
+    max-height: 200px;
+  }
+
+  .content {
+    padding: 10px;
+  }
+
+  .top {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .photo {
+    margin-bottom: 10px;
+  }
+}
+
+
+.photo-edit-box {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.edit-photo {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 2px solid #ddd;
+}
+
+.upload-btn {
+  display: inline-block;
+  background: #007bff;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.upload-btn input {
+  display: none;
+}
